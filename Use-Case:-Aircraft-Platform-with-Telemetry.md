@@ -1,6 +1,6 @@
 ## Use Case Description
 
-Model a simplified aircraft platform with the following sensors providing telemetry:
+A simplified aircraft platform with the following sensors providing telemetry:
 - GPS Sensor
 - Inertial Motion Unit
 - Aerodynamic Sensors
